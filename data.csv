@@ -1,0 +1,145 @@
+transaction_text,category
+canteen lunch,Food
+college canteen dosa,Food
+mess bill payment,Food
+hostel mess fee,Food
+bunk tea with friends,Food
+evening samosa near gate,Food
+midnight biryani order,Food
+swiggy biryani,Food
+zomato burger,Food
+dominos pizza,Food
+pizza night hostel,Food
+cafe coffee day bill,Food
+tea kadai snacks,Food
+juice shop bill,Food
+ice cream after class,Food
+birthday treat hotel,Food
+shawarma roll,Food
+fried rice parcel,Food
+chicken 65 parcel,Food
+parotta salna,Food
+food court lunch,Food
+breakfast idli,Food
+late night maggi,Food
+kurkure and coke,Food
+canteen meals,Food
+mess advance payment,Food
+chai and biscuit,Food
+canteen sandwich,Food
+cool drinks shop,Food
+milkshake shop bill,Food
+bus pass recharge,Transport
+college bus fee,Transport
+auto fare,Transport
+share auto,Transport
+uber ride,Transport
+ola cab,Transport
+metro recharge,Transport
+train ticket hometown,Travel
+flight ticket vacation,Travel
+petrol bunk refill,Transport
+fuel refill bike,Transport
+diesel refill car,Transport
+bike servicing,Transport
+scooty petrol,Transport
+parking fee mall,Transport
+rapido bike taxi,Transport
+college trip bus payment,Travel
+railway ticket booking,Travel
+airport cab fare,Transport
+semester exam fee,Education
+tuition fee payment,Education
+college admission fee,Education
+lab record printout,Education
+assignment printing,Education
+project material purchase,Education
+final year project expense,Education
+notebook purchase,Education
+pen and pencil purchase,Education
+textbook buy,Education
+second hand books,Education
+library fine payment,Education
+online course payment,Education
+udemy python course,Education
+coursera subscription,Education
+workshop registration,Education
+symposium entry fee,Education
+certification exam fee,Education
+revaluation fee,Education
+college culturals registration,Education
+amazon shopping,Shopping
+flipkart order,Shopping
+myntra tshirt,Shopping
+new jeans purchase,Shopping
+shoes from mall,Shopping
+backpack buy,Shopping
+college bag purchase,Shopping
+watch online order,Shopping
+mobile case buy,Shopping
+earphones purchase,Shopping
+headphones amazon,Shopping
+laptop stand purchase,Shopping
+keyboard buy,Shopping
+mouse purchase,Shopping
+power bank buy,Shopping
+smart watch order,Shopping
+dress shopping,Shopping
+hoodie purchase,Shopping
+winter jacket buy,Shopping
+sunglasses purchase,Shopping
+movie ticket booking,Entertainment
+bookmyshow ticket,Entertainment
+mass bunk movie,Entertainment
+netflix subscription,Entertainment
+spotify premium,Entertainment
+youtube premium,Entertainment
+gaming recharge,Entertainment
+pubg uc purchase,Entertainment
+bgmi recharge,Entertainment
+ps5 game buy,Entertainment
+cricket match ticket,Entertainment
+ipl ticket booking,Entertainment
+concert ticket,Entertainment
+dj night entry,Entertainment
+bowling with friends,Entertainment
+go karting ticket,Entertainment
+amusement park entry,Entertainment
+beach trip expense,Entertainment
+outing with friends,Entertainment
+birthday party expense,Entertainment
+electricity bill,Utilities
+wifi recharge,Utilities
+broadband bill,Utilities
+mobile recharge,Utilities
+data pack recharge,Utilities
+hostel rent,Utilities
+room rent,Utilities
+pg rent payment,Utilities
+water bill,Utilities
+gas cylinder booking,Utilities
+laundry payment,Utilities
+dth recharge,Utilities
+eb bill payment,Utilities
+internet bill,Utilities
+maintenance fee hostel,Utilities
+medical shop bill,Health
+doctor consultation,Health
+clinic visit fee,Health
+hospital bill,Health
+pharmacy purchase,Health
+gym membership,Health
+protein powder buy,Health
+vitamin tablets,Health
+health checkup,Health
+dental treatment,Health
+eye checkup,Health
+first aid kit buy,Health
+pain relief spray,Health
+tablet for fever,Health
+health insurance payment,Health
+sports shoes for gym,Health
+football purchase,Health
+badminton racket buy,Health
+injury treatment expense,Health
+physiotherapy session,Health
